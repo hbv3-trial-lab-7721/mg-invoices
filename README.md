@@ -1,0 +1,2 @@
+# mg-invoices
+lab: invoices
